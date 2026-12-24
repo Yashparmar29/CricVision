@@ -1,5 +1,4 @@
 # CricVision Enhancements - Add More Features
-
 ## Plan Steps:
 - [ ] 1. Add Chart.js CDN to templates/base.html
 - [ ] 2. Create static/charts.js with chart configs
